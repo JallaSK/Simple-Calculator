@@ -29,15 +29,14 @@ Calculator-Project/
 
 
 ## Screenshots
-![Screenshot (409)](https://github.com/user-attachments/assets/bac68f3d-e6d1-4d06-9fc0-60cda75c7ba9)
 ![Screenshot (410)](https://github.com/user-attachments/assets/8479ffc0-4763-4feb-97ab-2e29d7fd5111)
-![Screenshot (411)](https://github.com/user-attachments/assets/d3a62259-15fd-4dfa-93a3-45b6951d15ac)
+
 
 
 ## Future Enhancements
-- Implement a history feature to track calculations
-- Add keyboard support for number and operator inputs
-- Improve UI design with animations
+- Implement a history feature to Track Calculations.
+- Add Scientific Functions.
+- Improve UI Design
 
 
 ## License
